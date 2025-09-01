@@ -1,0 +1,594 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 100%;
+    /* margin-left: 150px; */
+    /* background-color: blueviolet; */
+}
+header{
+  display: flex;
+  background-color: white;
+  align-items: center;
+  height: 70px;
+  width: 100%;
+  justify-content: space-around;
+  /* padding-left: 100px; */
+  /* padding-right: 100px; */
+  position: fixed;
+  z-index: 10;
+}
+.buz-logo{
+    width: 20px;
+    height: 20px;
+    
+}
+.buz-name{
+    font-size: 1rem;
+    font-family: arial;
+    color: black;
+}
+nav{
+    display: flex;
+    align-items: center;
+    width: 800px;
+    justify-content: space-around;
+}
+.search{
+    width: 20px;
+    height: 20px;
+}
+.qr-code{
+ width: 20px;
+ height: 20px;
+ margin-left: 10px;   
+}
+ul{
+    display: flex;
+    list-style: none;
+    width: 70%;
+    justify-content: space-around;
+    font-family: arial;
+}
+li{
+    cursor: pointer;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+#round{
+    width: 20px;
+    height: 20px;
+    margin-left: 33px;
+}
+.hot{
+    font-family: arial;
+    font-size: 0.5rem;
+    /* font-weight: bold; */
+    margin-left: 5px;
+    width: 100px;
+    color: grey;
+}
+.hot span{
+    font-weight: bold;
+    color: black;
+}
+.sect-1{
+    background-image: url('meeting\ image.jfif');
+    background-repeat: no-repeat;
+    background-size: 100% 600px;
+    background-position: center;
+    animation-name: Dudu;
+    animation-duration: 20s;
+    animation-iteration-count: 4;
+    height: 520px;
+    background-color: rgba(0, 0, 0, 0.587);
+    background-blend-mode: darken;
+    padding-top: 70px;
+    display: flex;
+    position: relative;
+
+}
+@keyframes Dudu{
+    10%{
+        background-image: url('meeting\ 1.jfif');
+    }
+    20%{
+        background-image: url('meeting\ 2.jfif');
+    }
+    30%{
+        background-image: url('meeting\ yellow.jfif');
+    }
+    
+
+}
+.store-btn{
+    font-family: arial;
+    border-radius: 10px;
+    border: 0.5px solid rgba(219, 123, 5, 0.952);
+    /* background-color: rgba(99, 81, 44, 0.42); */
+    width: 70px;
+    height: 7px;
+    padding: 4px 2px;
+}
+.success{
+    color: rgb(255, 179, 0);
+    font-size: 8px;
+    text-align: center;
+    /* padding-top: 5px ; */
+}
+#path{
+    color: white;
+    font-family: arial;
+    margin-top: 20px;
+    font-size: 2.5rem;
+    animation: toease 5s 1 ease forwards;
+    transform: translateX(0);
+}
+@keyframes toease{
+    10%{
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+    20%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.lorem1{
+    font-family: arial;
+    color: rgb(190, 182, 182);
+    font-size: 6px;
+    width: 380px;
+    margin-top: 17px;
+}
+.path-btn{
+    background-color: rgba(219, 123, 5, 0.952);
+    font-family: arial;
+    font-weight: bold;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 7px;
+    padding: 10px;
+    animation-name: Dudu2;
+    animation-duration: 0.15s;
+    animation-iteration-count: 5;
+}
+@keyframes Dudu2{
+    15%{
+        opacity:0;
+    }
+    25%{
+        opacity:1;
+    }
+}   
+#main1{
+    margin-left: 250px;
+    margin-top: 100px;
+    animation: ease-in left;
+}
+.round2{
+    width: 20px;
+    height: 20px;
+    margin-right: 6px;
+}
+#freedom{
+    color: black;
+    font-family: arial;
+    font-size: 8px;
+    font-weight: bold;
+    
+}
+#freedom span{
+    font-weight: bold;
+    font-size: 6px;
+}
+.main2{
+    display: flex;
+    height: 50px;
+    width: 200px;
+    background-color: white;
+    align-items: center;
+    padding-left: 12px;
+    border-radius: 3px;
+    margin-right: 10px;
+    box-shadow: 0 1px 5px;
+    z-index: 1;
+}
+.swap{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    /* bottom: 300px; */
+    margin-top: 250px;
+    position: absolute;
+
+}
+.swap-div1{
+    width: 65px;
+    height: 30px;
+    background-color: rgba(219, 123, 5, 0.459);
+    /* margin-left: -723.5px; */
+    /* padding-left: 10px; */
+    padding-bottom: 5px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+.swap-div2{
+    width: 65px;
+    height: 30px;
+    background-color: rgba(219, 123, 5, 0.459);
+    /* padding-left: 15px; */
+    padding-bottom: 5px;
+    /* margin-right: 20px;    */
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+.swap-img1{
+    width: 30px;
+    padding-left: 9px;
+    /* margin-left: -690px; */
+}
+.swap-img2{
+    width: 30px;
+    padding-left: 15px;
+}
+.bullet{
+    display: flex;
+    position: absolute;
+    left: 545px;
+    bottom: 30px;
+    gap: 10px;
+}
+.bullet div{
+    background-color: rgb(255, 255, 255);
+    height: 10px;
+    width: 10px;
+    border-radius: 5px;
+     
+}
+#sect-2{
+    display: flex;
+    align-items: center;
+    margin-left: 250px;
+    margin-top: -20px;
+}
+#round-image{
+    width: 222px;
+    height: 222px;
+    border-radius: 111px;
+    margin-top: -285px;
+    margin-left: 54px;
+    /* margin-left: 55px;
+    margin-top: -360px; */
+    /* margin-left:-155px; */
+    /* margin-top: -370px; */
+    background-color: rgba(0, 0, 0, 0.306);
+    background-blend-mode: darken;
+    background-image: url(meeting\ yellow.jfif);
+}
+.circle{
+    width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    background-color:  rgba(219, 123, 5, 0.952);
+    margin-left: 92px;
+}
+.tri-img{
+  margin-top: 300px;
+  margin-left: 70px;
+}
+#empty-rect{
+    width: 170px;
+    height: 250px;
+    border: 3px solid rgba(219, 123, 5, 0.952);
+    border-radius: 7px;
+    margin-left: 100px;
+    margin-top: 80px;
+}
+.custard-rect{
+    background:  linear-gradient(to bottom, rgba(219, 123, 5, 0.952), white);
+    width: 120px;
+    height: 250px;
+    border-radius: 5px;
+    margin-left: 50px;
+    margin-top: -300px;
+}
+.custard-rect2{
+ background: linear-gradient(to top, rgba(219, 123, 5, 0.952), white);
+    width: 120px;
+    height: 250px;
+    margin-left: 160px ;
+    border-radius: 5px;
+    margin-top: -170px;
+}
+.sect-3{
+    margin-left: 50px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.store-btn2{
+    /* margin-left: 500px; */
+    margin-bottom: 10px;
+}
+.commit{
+    font-family: arial;
+
+}
+.lorem-commit{
+    font-family: arial;
+    width: 370px;
+    font-size: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.male-user{
+    width: 8px;
+    height: 7px;
+    margin-top: 8px;
+}
+.lorem5{
+    font-family: arial;
+    font-size: 10px;
+    margin-left: 14px;
+    margin-top: -10.2px;
+}
+.main-flex{
+    display: flex;
+    gap: 20px;
+}
+
+#white{
+    border: 1px solid rgba(219, 123, 5, 0.952);
+    width: 70px;
+    height: 35px;
+    border-radius: 25px;
+    background-color: white;
+    font-family: arial;
+    font-size: 6px;
+    margin-top: 20px;
+    margin-left: 5px;
+
+}
+#white span{
+    color: rgba(219, 123, 5, 0.952);
+    font-size: 0.8rem;
+    /* margin-top: 5px; */
+    padding-top: 5px;
+}
+.sect-4{
+    background-color: rgb(231, 229, 229);
+    width: 100%;
+    height: 330px;
+    /* display: flex; */
+}
+.solution{
+    font-family: arial;
+
+}
+.solution-lorem{
+    font-family: arial;
+    font-size: 8px;
+    width: 350px;
+    color: rgb(65, 59, 59);
+    font-weight: bold;
+    margin-top: 12px;
+}
+.sect-4main{
+    margin-left: 230px;
+    margin-right: 250px;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.sect-4 img{
+    width: 231px;
+    height: 115px;
+    padding: 2px 0 2px 2px;
+}
+.solution-img{
+    width: 235px;
+    height: 190px;
+    background-color: white;
+}
+.round3{
+    width: 20px;
+    height: 20px;
+}
+.meeting-divs{
+    margin-left: 260px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.meeting-divs h5{
+    font-family: arial;
+    margin-left: 5px;
+}
+.meeting-divs p{
+    font-family: arial;
+    font-size: 8px;
+    margin-left: 5px;
+    margin-top: 7px;
+    font-weight: bold;
+}
+.lorem-gray{
+    color:rgb(65, 59, 59);
+}
+.operate{
+    font-family: arial;
+    /* text-align: center; */
+    margin-top: 6px;
+    margin-bottom: 20px;
+}
+#store{
+   /* margin-left: 45%; */
+    margin-left: 290px;
+}
+.store2{
+    margin-left: 60px;
+}
+.sect-5{
+    margin-top: 40px;
+    margin-left: 200px;
+    margin-bottom: 20px;
+    
+
+}
+.gradient-img{
+    width: 60px;
+    height: 60px;
+    margin-left: 40px;
+}
+.curve{
+    width: 55px;
+    height: 30px;
+    margin-top: 40px;
+    /* display: block; */
+}
+.div5-flex{
+    display: flex;
+}
+.div5-flex h5{
+    margin-left: 20px;
+    margin-top: -13px;   
+}
+.div5-flex p{
+  color: rgb(65, 59, 59);
+    font-family: arial;
+    font-size: 7px;
+    width: 125px;
+    text-align: center;
+    margin-left: 20px;
+    font-family: arial;    
+}
+.main-grad{
+    display: flex;
+}
+.down-mag{
+    margin-top: 50px;
+}
+.menu{
+    list-style: none;
+    line-height: 20px;
+    background-color: black;
+    width: 150px;
+    text-align: center;
+    position: fixed;
+    z-index: 10;
+    left: 50px;
+    top: 70px;
+    display: none;
+}
+.menu li{
+    color: white;
+    padding: 10px;
+}
+.menu li:hover{
+    background-color: white;
+    color: black;
+}
+.menu-img1, .menu-img2{
+    width: 30px;
+    height: 30px;
+    gap: 10px;
+    display: flex;
+    display: none;
+    padding: 0 30px;
+}
+
+/* .sect-5 div{
+
+} */
+
+/* Responsivness */
+
+@media(max-width: 768px){
+    .sect-4main{
+        margin: 0;
+    }
+    .meeting-divs{
+        margin-left: 20px;
+    }
+    .sect-5{
+        margin-left: 0;
+    }
+    #main1{
+        margin-left: 10px;
+    }
+    .main-grad{
+        /* display: flex; */
+    }
+    .bullet{
+        left: 360px;
+    }
+    #sect-2{
+        margin-left: 60px;
+    }
+    }
+
+    @media(max-width: 425px){
+        body{
+            /* background-color: red; */
+        }
+    #path{
+        font-size: .8rem;
+    }
+    .lorem1{
+        width: 300px;
+    }
+    #sect-2{
+        margin-left: 10px;
+    }
+    .sect-3{
+        display: block;
+    }
+    .storebtn{
+        margin-top: 80px;
+    }
+    .meeting-divs{
+        display: block;
+        margin-left: 80px;
+    }
+    .sect-5{
+        /* margin-top: 150px; */
+    }
+    .sect-4main{
+        gap: 20px;
+    }
+    .sect-4{
+        height: 770px;
+    }
+    
+    #store{
+        margin-left: 120px;
+    }
+    .main-grad{
+        display: block;
+        margin-top: 50px;
+        /* padding: 0 20px; */
+    }
+    .main-1{
+        margin-left: 140px;
+    }
+    .curve{
+        display: none;
+    }
+    .bullet{
+        left: 185px;
+    }
+    .menu-img1{
+        display: block;
+    }
+    nav{
+        display: none;
+    }
+    /* .menu{
+        display: block;
+    } */
+    }
